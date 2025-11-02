@@ -1,0 +1,35 @@
+{
+  "shop_name": "Mini Torts Bent RT",
+  "theme_color": "#ff66b2",
+  "logo_url": "/images/logo-mini.png",
+  "bot_token": "PASTE_YOUR_TOKEN_HERE",
+  "provider_token": "INSERT_PROVIDER_TOKEN_HERE",
+  "admin_id": "8499280765",
+  "payment": {
+    "card": "2202 2000 0000 0000 (пример карты)",
+    "qr": "https://via.placeholder.com/300.png?text=QR"
+  },
+  "catalog": [
+    {
+      "id": "t1",
+      "name": "Мини-торт 'Карамель'",
+      "price": 1200,
+      "photo": "/images/tart1.jpg",
+      "desc": "Нежный карамельный торт 500г"
+    },
+    {
+      "id": "t2",
+      "name": "Мини-торт 'Шоколад'",
+      "price": 1400,
+      "photo": "/images/tart2.jpg",
+      "desc": "Шоколадный торт с глазурью 600г"
+    },
+    {
+      "id": "t3",
+      "name": "Мини-торт 'Ягодный'",
+      "price": 1000,
+      "photo": "/images/tart3.jpg",
+      "desc": "Ягодный муссовый торт 450г"
+    }
+  ]
+}
